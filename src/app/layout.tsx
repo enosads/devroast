@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { JetBrains_Mono } from "next/font/google";
+import { Navbar } from "@/components/navbar";
 import "./globals.css";
 
 const jetBrainsMono = JetBrains_Mono({
@@ -20,8 +21,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${jetBrainsMono.variable} antialiased bg-[#0A0A0A] text-[#FAFAFA]`}
+        className={`${jetBrainsMono.variable} font-mono antialiased bg-bg-page text-text-primary`}
       >
+        <Navbar />
         {children}
       </body>
     </html>

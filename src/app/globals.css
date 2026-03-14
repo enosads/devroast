@@ -5,6 +5,28 @@
    ======================================== */
 
 :root {
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 40px;
+
+  /* Border Radius */
+  --radius-none: 0px;
+  --radius-m: 16px;
+  --radius-pill: 999px;
+}
+
+/* ========================================
+   Tailwind v4 Theme Tokens
+   ======================================== */
+
+@theme inline {
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", monospace;
+}
+
+@theme {
   /* Background */
   --color-bg-page: #0a0a0a;
   --color-bg-surface: #0f0f0f;
@@ -90,29 +112,9 @@
   --color-syn-operator: #abb2bf;
   --color-syn-property: #98c379;
 
-  /* Spacing */
-  --spacing-xs: 4px;
-  --spacing-sm: 8px;
-  --spacing-md: 16px;
-  --spacing-lg: 24px;
-  --spacing-xl: 40px;
-
-  /* Border Radius */
-  --radius-none: 0px;
-  --radius-m: 16px;
-  --radius-pill: 999px;
-
   /* Static Colors */
   --color-black: #000000;
   --color-white: #ffffff;
-}
-
-/* ========================================
-   Tailwind v4 Theme Tokens
-   ======================================== */
-
-@theme {
-  --font-mono: var(--font-jetbrains-mono);
 }
 
 /* ========================================
@@ -123,14 +125,5 @@
   html,
   body {
     height: 100%;
-  }
-
-  /* Font utilities */
-  .font-primary {
-    font-family: var(--font-jetbrains-mono), "JetBrains Mono", monospace;
-  }
-
-  .font-secondary {
-    font-family: "Geist", sans-serif;
   }
 }

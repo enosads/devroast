@@ -1,34 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DevRoast
+
+**Paste your code. Get roasted.**
+
+DevRoast is a web app where developers paste their code and receive a brutally honest (and sometimes hilarious) code review. Think of it as a code roast — your code goes in, a savage analysis comes out.
+
+Built during [Rocketseat](https://rocketseat.com.br)'s **NLW (Next Level Week)** event, following the lessons and challenges from the event.
+
+## Features
+
+- **Code submission** — Paste any code snippet into the terminal-style editor
+- **Roast mode** — Toggle maximum sarcasm for extra spicy feedback
+- **Score rating** — Every submission gets a score from 0 to 10
+- **Detailed analysis** — Line-by-line breakdown of what's wrong (and occasionally what's right)
+- **Diff suggestions** — See exactly what should change, with added/removed line highlights
+- **Syntax highlighting** — Your code is rendered with proper syntax colors
+- **Shame leaderboard** — The worst code on the internet, ranked by shame
+
+## Screenshots
+
+The app features a dark, terminal-inspired design with a monospace font and green accent colors — because roasting code should feel like hacking.
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Start the dev server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to see the app.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## About NLW
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[NLW (Next Level Week)](https://www.rocketseat.com.br/eventos/nlw) is a free, intensive event by Rocketseat where developers build a complete project in one week, leveling up their skills with hands-on practice and real-world applications.
