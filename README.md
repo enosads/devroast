@@ -1,37 +1,33 @@
 # DevRoast
 
-**Paste your code. Get roasted.**
+**Cole seu codigo. Receba o roast.**
 
-DevRoast is a web app where developers paste their code and receive a brutally honest (and sometimes hilarious) code review. Think of it as a code roast — your code goes in, a savage analysis comes out.
+DevRoast e um app web onde devs colam seu codigo e recebem uma analise critica brutalmente honesta (e as vezes hilaria). Pense como um roast de codigo — seu codigo entra, uma analise selvagem sai.
 
-Built during [Rocketseat](https://rocketseat.com.br)'s **NLW (Next Level Week)** event, following the lessons and challenges from the event.
+Construido durante o evento **NLW (Next Level Week)** da [Rocketseat](https://rocketseat.com.br), seguindo as aulas e desafios do evento.
 
-## Features
+## Funcionalidades
 
-- **Code submission** — Paste any code snippet into the terminal-style editor
-- **Roast mode** — Toggle maximum sarcasm for extra spicy feedback
-- **Score rating** — Every submission gets a score from 0 to 10
-- **Detailed analysis** — Line-by-line breakdown of what's wrong (and occasionally what's right)
-- **Diff suggestions** — See exactly what should change, with added/removed line highlights
-- **Syntax highlighting** — Your code is rendered with proper syntax colors
-- **Shame leaderboard** — The worst code on the internet, ranked by shame
+- **Envio de codigo** — Cole qualquer trecho de codigo no editor estilo terminal
+- **Roast mode** — Ative o sarcasmo maximo para um feedback extra apimentado
+- **Nota de 0 a 10** — Cada envio recebe uma nota representada em um anel de score
+- **Analise detalhada** — Breakdown linha a linha do que esta errado (e ocasionalmente do que esta certo)
+- **Sugestoes em diff** — Veja exatamente o que deveria mudar, com linhas adicionadas/removidas
+- **Syntax highlighting** — Seu codigo renderizado com cores de sintaxe
+- **Shame leaderboard** — O pior codigo da internet, ranqueado pela vergonha
 
-## Screenshots
-
-The app features a dark, terminal-inspired design with a monospace font and green accent colors — because roasting code should feel like hacking.
-
-## Getting Started
+## Como rodar
 
 ```bash
-# Install dependencies
+# Instalar dependencias
 npm install
 
-# Start the dev server
+# Iniciar o servidor de desenvolvimento
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to see the app.
+Acesse [http://localhost:3000](http://localhost:3000) para ver o app.
 
-## About NLW
+## Sobre o NLW
 
-[NLW (Next Level Week)](https://www.rocketseat.com.br/eventos/nlw) is a free, intensive event by Rocketseat where developers build a complete project in one week, leveling up their skills with hands-on practice and real-world applications.
+[NLW (Next Level Week)](https://www.rocketseat.com.br/eventos/nlw) e um evento gratuito e intensivo da Rocketseat onde devs constroem um projeto completo em uma semana, evoluindo suas habilidades com pratica hands-on e aplicacoes do mundo real.

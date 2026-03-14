@@ -27,17 +27,9 @@ npm run format    # Biome format
 
 ```
 src/
-├── app/
-│   ├── layout.tsx              # Layout raiz (Navbar + fonts)
-│   ├── page.tsx                # Homepage
-│   ├── home-actions.tsx        # Editor + actions (client)
-│   ├── globals.css             # Design tokens
-│   └── components/page.tsx     # Showcase de componentes
-├── components/
-│   ├── navbar.tsx              # Navbar global
-│   ├── code-editor.tsx         # Editor de codigo (client)
-│   └── ui/                     # Componentes UI reutilizaveis
-│       └── AGENTS.md           # Guia de criacao de componentes UI
+├── app/                  # Rotas e paginas (Next.js App Router)
+├── components/           # Componentes de feature/pagina
+│   └── ui/               # Componentes UI reutilizaveis (ver AGENTS.md local)
 ```
 
 ## Padroes globais
