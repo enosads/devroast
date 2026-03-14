@@ -1,1 +1,136 @@
 @import "tailwindcss";
+
+/* ========================================
+   Design Tokens from devroast.pen
+   ======================================== */
+
+:root {
+  /* Background */
+  --color-bg-page: #0a0a0a;
+  --color-bg-surface: #0f0f0f;
+  --color-bg-elevated: #1a1a1a;
+  --color-bg-input: #111111;
+
+  /* Text */
+  --color-text-primary: #e5e5e5;
+  --color-text-secondary: #a3a3a3;
+  --color-text-tertiary: #737373;
+  --color-text-muted: #525252;
+
+  /* Primary */
+  --color-primary: #ff8400;
+  --color-primary-foreground: #111111;
+
+  /* Secondary */
+  --color-secondary: #2e2e2e;
+  --color-secondary-foreground: #ffffff;
+
+  /* Destructive */
+  --color-destructive: #ff5c33;
+
+  /* Muted */
+  --color-muted: #2e2e2e;
+  --color-muted-foreground: #b8b9b6;
+
+  /* Card */
+  --color-card: #1a1a1a;
+  --color-card-foreground: #ffffff;
+
+  /* Popover */
+  --color-popover: #1a1a1a;
+  --color-popover-foreground: #ffffff;
+
+  /* Accent */
+  --color-accent: #111111;
+  --color-accent-foreground: #f2f3f0;
+
+  /* Border */
+  --color-border: #2e2e2e;
+  --color-border-primary: #1f1f1f;
+  --color-border-secondary: #252525;
+  --color-border-focus: #10b981;
+  --color-input: #2e2e2e;
+  --color-ring: #666666;
+
+  /* Accent Colors */
+  --color-green: #22c55e;
+  --color-red: #ef4444;
+  --color-amber: #f59e0b;
+  --color-orange: #f97316;
+  --color-blue: #3b82f6;
+  --color-cyan: #06b6d4;
+
+  /* Status */
+  --color-error: #24100b;
+  --color-error-foreground: #ff5c33;
+  --color-success: #222924;
+  --color-success-foreground: #b6ffce;
+  --color-warning: #291c0f;
+  --color-warning-foreground: #ff8400;
+  --color-info: #222229;
+  --color-info-foreground: #b2b2ff;
+
+  /* Sidebar */
+  --color-sidebar: #18181b;
+  --color-sidebar-foreground: #fafafa;
+  --color-sidebar-accent: #2a2a30;
+  --color-sidebar-accent-foreground: #fafafa;
+  --color-sidebar-border: #ffffff1a;
+  --color-sidebar-primary: #18181b;
+  --color-sidebar-primary-foreground: #fafafa;
+  --color-sidebar-ring: #71717a;
+
+  /* Syntax Highlighting */
+  --color-syn-keyword: #c678dd;
+  --color-syn-function: #61afef;
+  --color-syn-variable: #e06c75;
+  --color-syn-string: #e5c07b;
+  --color-syn-type: #e5c07b;
+  --color-syn-number: #d19a66;
+  --color-syn-operator: #abb2bf;
+  --color-syn-property: #98c379;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 40px;
+
+  /* Border Radius */
+  --radius-none: 0px;
+  --radius-m: 16px;
+  --radius-pill: 999px;
+
+  /* Static Colors */
+  --color-black: #000000;
+  --color-white: #ffffff;
+}
+
+/* ========================================
+   Tailwind v4 Theme Tokens
+   ======================================== */
+
+@theme {
+  --font-mono: var(--font-jetbrains-mono);
+}
+
+/* ========================================
+   Base Styles
+   ======================================== */
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+  }
+
+  /* Font utilities */
+  .font-primary {
+    font-family: var(--font-jetbrains-mono), "JetBrains Mono", monospace;
+  }
+
+  .font-secondary {
+    font-family: "Geist", sans-serif;
+  }
+}
